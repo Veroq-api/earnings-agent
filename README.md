@@ -14,6 +14,24 @@ export VEROQ_API_KEY=vq_live_xxx
 python agent.py
 ```
 
+## Example Output
+
+```
+Checking earnings calendar...
+
+Found 8 companies reporting:
+
+  AAPL   | 2026-04-30 | EPS est: 1.96
+  MSFT   | 2026-04-29 | EPS est: 3.22
+  AMZN   | 2026-04-24 | EPS est: 1.40
+  ...
+
+Deep dive: AAPL
+  Apple trades at $248.80 with RSI 37.94 (oversold)...
+
+Pre-earnings signal: LEAN_BUY (63/100)
+```
+
 ## Features
 
 - Automatic earnings calendar scanning
